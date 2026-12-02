@@ -1,0 +1,73 @@
+
+[
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "price": 1500,
+        "category": "Electronics",
+        "description": "Wireless headphones with clear sound and noise cancellation."
+    },
+    {
+        "id": 2,
+        "name": "Smart Watch",
+        "price": 2000,
+        "category": "Electronics",
+        "description": "Smart watch with fitness tracking and heart rate monitoring."
+    },
+    {
+        "id": 3,
+        "name": "Wireless Mouse",
+        "price": 500,
+        "category": "Accessories",
+        "description": "Wireless mouse suitable for office and computer work."
+    },
+    {
+        "id": 4,
+        "name": "Bluetooth Speaker",
+        "price": 1200,
+        "category": "Electronics",
+        "description": "Portable Bluetooth speaker with powerful sound."
+    },
+    {
+        "id": 5,
+        "name": "Laptop Backpack",
+        "price": 900,
+        "category": "Accessories",
+        "description": "Water resistant backpack suitable for carrying laptops."
+    },
+    {
+        "id": 6,
+        "name": "Mechanical Keyboard",
+        "price": 1800,
+        "category": "Accessories",
+        "description": "Mechanical keyboard suitable for typing and gaming."
+    },
+    {
+        "id": 7,
+        "name": "USB Flash Drive",
+        "price": 400,
+        "category": "Storage",
+        "description": "32GB USB flash drive for storing files and documents."
+    },
+    {
+        "id": 8,
+        "name": "Power Bank",
+        "price": 1100,
+        "category": "Electronics",
+        "description": "10000mAh power bank for charging mobile devices."
+    },
+    {
+        "id": 9,
+        "name": "Webcam",
+        "price": 1300,
+        "category": "Accessories",
+        "description": "HD webcam suitable for online meetings and video calls."
+    },
+    {
+        "id": 10,
+        "name": "Laptop Stand",
+        "price": 700,
+        "category": "Accessories",
+        "description": "Adjustable laptop stand for comfortable working."
+    }
+]
